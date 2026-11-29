@@ -1,0 +1,29 @@
+name: Aufgabe
+description: Eine abgegrenzte Aufgabe, die eine Leitung oder ein Agent übernehmen kann
+labels: ["agent::ready"]
+body:
+  - type: textarea
+    id: ziel
+    attributes:
+      label: Ziel
+      description: Was soll danach anders sein? Ein bis drei Sätze.
+    validations:
+      required: true
+  - type: textarea
+    id: abnahme
+    attributes:
+      label: Abnahme
+      description: Woran erkennt Lars, dass es fertig ist (Check, Test, Screenshot, Messung)?
+    validations:
+      required: true
+  - type: textarea
+    id: grenzen
+    attributes:
+      label: Grenzen
+      description: "Was darf nicht angefasst werden (Rechte, Kosten, neue Dienste: E3)?"
+  - type: input
+    id: herkunft
+    attributes:
+      label: Herkunft
+      description: "Nur wenn eine Leitung oder ein Agent das Issue anlegt: das Issue von Lars, aus dem die Aufgabe stammt (#n oder Link). Ohne diesen Verweis startet nichts von selbst (E42). Lars lässt das Feld leer."
+      placeholder: "buettgen-app/ai-factory#56"
