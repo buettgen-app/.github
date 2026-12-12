@@ -1,0 +1,36 @@
+name: Epic
+description: Ein Thema mit mehreren Arbeitsstücken (als Sub-Issues)
+title: "[Epic] "
+labels: ["epic"]
+body:
+  - type: textarea
+    id: ziel
+    attributes:
+      label: Ziel
+      description: "An welchem Ziel hängt das Epic, und woran misst man es?"
+    validations:
+      required: true
+  - type: textarea
+    id: thema
+    attributes:
+      label: Thema
+      description: "Welches Problem, für wen?"
+    validations:
+      required: true
+  - type: input
+    id: appetit
+    attributes:
+      label: Appetit
+      description: "Wie viel darf es kosten (% Wochenlimit)?"
+  - type: textarea
+    id: umfang
+    attributes:
+      label: Umfang und Nicht-Ziele
+      description: "Was ist drin, was nicht?"
+  - type: textarea
+    id: fertig
+    attributes:
+      label: Fertig, wenn
+      description: "Beobachtbare Kriterien für das ganze Epic."
+    validations:
+      required: true

@@ -1,0 +1,32 @@
+name: Arbeitsstück
+description: Eine Sitzung, ein PR; mit Akzeptanzkriterien (Gherkin)
+body:
+  - type: textarea
+    id: ziel
+    attributes:
+      label: Ziel
+      description: "Als <Rolle> will ich <Fähigkeit>, damit <Nutzen>."
+    validations:
+      required: true
+  - type: textarea
+    id: akzeptanz
+    attributes:
+      label: Akzeptanzkriterien
+      description: "Gherkin: Angenommen, Wenn, Dann."
+      value: |
+        Szenario: 
+          Angenommen 
+          Wenn 
+          Dann 
+    validations:
+      required: true
+  - type: textarea
+    id: grenzen
+    attributes:
+      label: Grenzen
+      description: "Was darf nicht angefasst werden?"
+  - type: textarea
+    id: nachweis
+    attributes:
+      label: Nachweis
+      description: "Check, Test, Bild oder Messung."
